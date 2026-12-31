@@ -39,7 +39,3 @@
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 ![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat&logo=reactquery&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-
-## 📚 공부 기록
-
-[TIL](https://github.com/jjhhss100906/TIL) · [React Router 정리](https://github.com/jjhhss100906/frontendstudy)
